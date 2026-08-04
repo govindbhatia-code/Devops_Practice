@@ -1,0 +1,9 @@
+mkdir
+rmdir
+ls
+cd
+bash
+touch
+touch -a
+touch -m
+cat >
